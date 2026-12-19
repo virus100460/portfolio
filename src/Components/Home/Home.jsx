@@ -12,7 +12,10 @@ const Home = () => {
           data-aos="zoom-in"
           className="text-sm md:text-xl tracking-tight pt-5"
         >
-          I'm a React Developer , FrontEnd Developer and AEM FrontEnd Developer
+        I'm a Senior Frontend Developer specializing in React.js, JavaScript, and Adobe Experience Manager (AEM Author Dev), with 5 years of professional experience building modern, responsive, and accessible web applications. I enjoy transforming creative designs into pixel-perfect user experiences, developing reusable UI components, and building efficient frontend solutions. Experienced in frontend CI/CD pipelines, AI-powered development, and automation using Claude AI, GitHub Copilot, and Playwright. My expertise includes React.js, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, AEM, Git, GitHub, and Linux. I'm passionate about technology, continuous learning, and delivering high-quality digital experiences.
+
+
+          {/* I'm a React Developer , FrontEnd Developer and AEM FrontEnd Developer
           (AEM Author Dev). Proficient in delivering exceptional customer
           experiences through collaborative work. Skilled in crafting visually
           appealing and user-centric interfaces to ensure optimal usability and
@@ -20,7 +23,7 @@ const Home = () => {
           expertise lies in Reaxt Js, HTML, CSS, Tailwind, Bootstrap, AEM, Baisc
           JS and Linux. I hold Certified Ethical Hacker (CEH), Az-900: Microsoft
           Azure Fundamentals and AI-900: Microsoft Azure AI Fundamentals
-          certifications.
+          certifications. */}
         </p>
         <div className="flex flex-wrap gap-4">
           <a href="mailto:mohitsinghrajput460@gmail.com">
@@ -31,7 +34,7 @@ const Home = () => {
             Contact ME
           </button>
         </a>
-        <a href="https://drive.google.com/file/d/1TuK5R8NJKQdwE4EJn5SvIvKSojbWC7Et/view" target="_blank">
+        <a href="https://drive.google.com/file/d/1FH3yOstB4Jbwyy3uAOzE3r8v3gQ4_d0J/view?usp=drive_link" target="_blank">
           <button
             data-aos="zoom-in"
             className="mt-5 md:md-10 text-white py-2 px-9 text-sm md:text-lg md:py-2 md:px-4 hover:opacity-85 duration-300 hover:scale-105 font-semibold rounded-3xl bg-[#465697]"

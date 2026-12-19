@@ -21,19 +21,7 @@ const About = () => {
                     React Developer
                   </h1>
                   <p className="text-sm md:text-md leading-tight">
-                    With over 3.5+ years of experience as a React Developer, I
-                    specialize in crafting dynamic, intuitive web applications
-                    using React, Redux, and modern JavaScript frameworks. My
-                    expertise lies in front-end development, component-based
-                    architecture, and optimizing performance, all aimed at
-                    delivering smooth and responsive user interfaces. I have
-                    contributed to several successful projects, working closely
-                    with cross-functional teams to build high-quality web
-                    applications. My skills in integrating RESTful APIs,
-                    managing state with Redux, and leveraging React Hooks enable
-                    me to create efficient and scalable solutions. I am also
-                    adept at writing clean, maintainable code and ensuring
-                    cross-device and cross-browser compatibility.
+                    With 5 years of professional experience in frontend development, I specialize in building modern, scalable, and high-performance web applications using React.js and JavaScript. I have hands-on experience developing reusable components, creating interactive user interfaces, integrating REST APIs, and transforming complex requirements into intuitive digital experiences. I focus on writing clean, maintainable code while ensuring application performance, accessibility, and cross-browser compatibility. I enjoy solving challenging frontend problems, optimizing existing applications, and continuously exploring modern React development practices.
                   </p>
                 </span>
               </div>
@@ -46,19 +34,7 @@ const About = () => {
                     FrontEnd Developer
                   </h1>
                   <p className="text-sm md:text-md leading-tight">
-                    As a Front-End Developer with 3.5+ years of experience, I am
-                    dedicated to building visually engaging, interactive, and
-                    high-performance web applications. I specialize in
-                    developing responsive and user-friendly interfaces using
-                    HTML, CSS, Tailwind, Bootstrap, JavaScript, and React.js. I
-                    possess a strong foundation in modern front-end development
-                    practices, including responsive design, cross-browser
-                    compatibility, and performance optimization. My expertise
-                    extends to integrating third-party libraries and utilizing
-                    Git for version control to ensure efficient and organized
-                    workflows. I am experienced in collaborating with designers
-                    and back-end developers to deliver seamless user interfaces
-                    and exceptional user experiences.
+                    With 5 years of professional experience in frontend development, I specialize in creating visually appealing, accessible, and pixel-perfect web experiences. I have hands-on experience translating Figma, Adobe XD, and Photoshop designs into production-ready interfaces using HTML5, CSS3, JavaScript, React.js, Tailwind CSS, Bootstrap, and Material UI. My experience extends to responsive web development, UI customization, performance optimization, and frontend engineering. I have independently designed and implemented GitHub-based frontend deployment pipelines and continuously enhanced CI/CD workflows with smart test execution. I also leverage AI-powered tools such as Claude AI, GitHub Copilot, and Playwright to improve development and testing workflows.
                   </p>
                 </span>
               </div>
@@ -72,24 +48,27 @@ const About = () => {
                     AEM FrontEnd Developer (AEM Author Dev)
                   </h1>
                   <p className="text-sm md:text-md leading-tight">
-                    As an AEM Front-End Developer with 3.5+ years of experience, I
-                    specialize in building and maintaining dynamic, responsive,
-                    and high-performance websites using Adobe Experience Manager
-                    (AEM). My expertise includes developing AEM components,
-                    templates, and workflows, ensuring seamless content
-                    management and integration of front-end technologies with
-                    AEM’s robust content management platform. I am skilled in
-                    customizing and extending AEM components to align with
-                    project requirements. I leverage front-end technologies such
-                    as HTML, CSS, Bootstrap, JavaScript, and React to create
-                    efficient, user-friendly interfaces. Additionally, I have
-                    extensive experience working with AEM’s authoring tools,
-                    ensuring an intuitive content creation process for
-                    non-technical users.
+                    With 5 years of professional experience in frontend development, including hands-on work with Adobe Experience Manager (AEM), I specialize in developing, customizing, and maintaining interactive web experiences. My experience includes AEM page development, component customization, modifying existing components, client library integration, and JSON-driven content rendering. I have developed interactive map components with hover functionality and responsive content delivery for desktop and mobile platforms. I work with HTML5, CSS3, JavaScript, React.js, Bootstrap, and AEM authoring capabilities to transform design requirements into reusable and user-friendly digital experiences.
                   </p>
                 </span>
               </div>
             </div>
+
+            <div data-aos="zoom-in">
+              {" "}
+              <div className="flex gap-3 py-4">
+                <IoArrowForward size={30} className="mt-1" />
+                <span className="w-[35rem]">
+                  <h1 className="text-xl md:text-2xl font-semibold leading-tight">
+                    Engineering, Automation & Innovation
+                  </h1>
+                  <p className="text-sm md:text-md leading-tight">
+                    With 5 years of professional experience in frontend engineering, I am passionate about engineering efficiency, automation, and continuous improvement. I have independently designed and implemented frontend deployment pipelines using GitHub and continuously enhanced CI/CD workflows with smart test execution. I also contribute to strengthening application security through API payload integrity validation and related protection measures. I actively leverage AI-powered development tools, including Claude AI and GitHub Copilot, alongside Playwright for debugging, testing, and improving development workflows. I enjoy solving complex technical challenges, optimizing application performance, mentoring developers, and collaborating with cross-functional teams to deliver reliable, scalable, and high-quality software solutions.
+                  </p>
+                </span>
+              </div>
+            </div>
+
           </ul>
         </div>
       </div>

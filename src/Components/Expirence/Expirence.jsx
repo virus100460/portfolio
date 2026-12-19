@@ -124,13 +124,20 @@ const Expirence = () => {
             <span className="text-white">
               <h2 className="leading-tight">Software Engineer, Accenture</h2>
               <p className="text-sm leading-tight font-thin">
-                November 2021 - Present{" "}
+                November 2021 – November 2026
+              </p>
+              <p className="mt-2"><b>Career progression</b></p>
+              <p>
+                <ul>
+                  <li>1. Application Devlopment Associate - November 2021 – November 2022</li>
+                  <li>2. Application Devlopment Analyst - December 2022 – November 2025</li>
+                  <li>3. Application Devlopment Senior Analyst - December 2025 – November 2026</li>
+                </ul>        
               </p>
               <ul className="text-sm py-2">
                 <li>
-                  Work as Reat Developer, FrontEnd Developer & AEM Developer
+                  <i>React.js · Frontend Development · Adobe Experience Manager · CI/CD · AI Development</i>
                 </li>
-                <li>Application Developer Analyst</li>
               </ul>
             </span>
           </div>
